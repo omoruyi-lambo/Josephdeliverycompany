@@ -3,33 +3,33 @@ import ServicePageTemplate from '../../components/ServicePageTemplate';
 export default function FreightPage() {
   return (
     <ServicePageTemplate
-      title="Freight & Cargo"
-      eyebrowLabel="Heavy & Bulk Shipments"
-      heroDesc="Full truckload, part-load, and air freight solutions for industrial cargo, palletised goods, and high-volume commercial shipments across Nigeria and beyond."
-      imgSrc="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1400&q=80"
-      imgAlt="Shipping containers at a freight port"
+      title="Sea Shipping"
+      eyebrowLabel="Ocean Freight"
+      heroDesc="Cost-effective ocean freight solutions for large shipments, containers and international commercial cargo."
+      imgSrc="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1400&q=80"
+      imgAlt="Container cargo ship travelling across the open sea"
       price="Custom Quote"
       deliveryTime="Flexible — Based on Route"
-      metaDesc="Freight and cargo shipping for heavy, palletised, and bulk shipments. Road and air freight across Nigeria and internationally."
+      metaDesc="Cost-effective sea shipping and ocean freight for large shipments, containers and international commercial cargo."
       features={[
-        { icon: 'fa-solid fa-truck-ramp-box', title: 'Full & Part Truckload', desc: 'Dedicated FTL or shared LTL capacity based on your volume requirements.' },
-        { icon: 'fa-solid fa-plane-departure', title: 'Air Freight', desc: 'Time-sensitive cargo flown on scheduled and charter services to domestic and international destinations.' },
-        { icon: 'fa-solid fa-pallet', title: 'Pallet & Container', desc: 'ISO container and standard EUR-pallet handling for structured loading and safe transit.' },
+        { icon: 'fa-solid fa-ship', title: 'Full Container Load (FCL)', desc: 'Dedicated 20ft or 40ft container for your cargo, ensuring secure and isolated transit.' },
+        { icon: 'fa-solid fa-boxes-stacked', title: 'Less than Container Load (LCL)', desc: 'Share container space with other shippers — ideal for smaller commercial volumes.' },
+        { icon: 'fa-solid fa-pallet', title: 'Pallet & Container Handling', desc: 'ISO container and standard pallet handling for structured loading and safe ocean transit.' },
         { icon: 'fa-solid fa-user-tie', title: 'Dedicated Account Manager', desc: 'A named contact manages your freight movements from booking to proof of delivery.' },
-        { icon: 'fa-solid fa-warehouse', title: 'Warehousing', desc: 'Short and long-term storage with inventory management and order fulfilment available.' },
-        { icon: 'fa-solid fa-file-invoice', title: 'Full Customs Clearance', desc: 'Import and export documentation, SON, NAFDAC, and other regulatory compliance managed for you.' },
+        { icon: 'fa-solid fa-warehouse', title: 'Port Warehousing', desc: 'Short and long-term storage at port facilities with inventory management available.' },
+        { icon: 'fa-solid fa-file-invoice', title: 'Full Customs Clearance', desc: 'Import and export documentation, bills of lading and regulatory compliance managed for you.' },
       ]}
       steps={[
-        { n: '01', title: 'Request a Quote', desc: 'Provide cargo dimensions, weight, origin, and destination for a tailored rate.' },
-        { n: '02', title: 'Confirm Booking', desc: 'Your account manager confirms the schedule, vehicle type, and documentation requirements.' },
-        { n: '03', title: 'Collection & Loading', desc: 'We dispatch the appropriate vehicle to your premises for loading and departure.' },
-        { n: '04', title: 'Delivery & POD', desc: 'Cargo delivered to the consignee with a signed proof of delivery and condition report.' },
+        { n: '01', title: 'Request a Quote', desc: 'Provide cargo dimensions, weight, origin port, and destination port for a tailored rate.' },
+        { n: '02', title: 'Confirm Booking', desc: 'Your account manager confirms the vessel schedule, container type, and documentation requirements.' },
+        { n: '03', title: 'Loading & Departure', desc: 'Cargo is loaded at origin port and departs on the confirmed vessel schedule.' },
+        { n: '04', title: 'Delivery & POD', desc: 'Cargo is cleared at destination port and delivered with a signed proof of delivery.' },
       ]}
       faqs={[
-        { q: 'Is there a minimum weight or size for freight?', a: 'Our freight service is designed for shipments above 70 kg or that require pallet/container handling. For lighter parcels, see our Standard or Express services.' },
-        { q: 'Can you handle hazardous or temperature-sensitive cargo?', a: 'Yes, with prior arrangement. Hazardous materials require ADR/IMDG documentation. Temperature-controlled vehicles are available for pharmaceutical and perishable cargo.' },
-        { q: 'How long does a domestic freight delivery take?', a: 'Domestic road freight typically takes 1–3 days depending on route. Cross-country routes are usually overnight.' },
-        { q: 'Do you offer warehousing alongside freight?', a: 'Yes. We can hold your cargo at our Lagos, Abuja, or Port Harcourt depots and release on your instruction, with daily inventory reports available.' },
+        { q: 'Is there a minimum size for sea shipping?', a: 'Sea shipping is best suited for large shipments, full or part container loads. For smaller or lighter cargo, see our Land or Air Shipping services.' },
+        { q: 'Can you handle hazardous or temperature-sensitive cargo?', a: 'Yes, with prior arrangement. Hazardous materials require IMDG documentation. Reefer containers are available for temperature-sensitive cargo.' },
+        { q: 'How long does international sea freight take?', a: 'Transit times depend on the origin and destination ports. Typical routes range from 7 to 35 days. Your account manager will provide a confirmed schedule at booking.' },
+        { q: 'Do you manage customs clearance at the destination?', a: 'Yes. We handle import documentation, bill of lading, and destination customs clearance as part of the full-service option.' },
       ]}
     />
   );

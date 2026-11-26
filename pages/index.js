@@ -4,6 +4,7 @@ import Hero from '../components/Hero';
 import TrackingForm from '../components/TrackingForm';
 import QuickActions from '../components/QuickActions';
 import Services from '../components/Services';
+import ShippingMethods from '../components/ShippingMethods';
 import HowItWorks from '../components/HowItWorks';
 import BusinessSection from '../components/BusinessSection';
 import CTA from '../components/CTA';
@@ -29,6 +30,7 @@ export default function Home() {
         <TrackingForm />
         <QuickActions />
         <Services />
+        <ShippingMethods />
         <HowItWorks />
         <BusinessSection />
         <CTA />
